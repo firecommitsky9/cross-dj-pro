@@ -74,3 +74,4 @@ Analysis detects a single constant tempo per file. For tracks with tempo changes
 Cross DJ Pro is a product of Mixvibes. Windows is a trademark of Microsoft Corporation. Controller brand names and file format names mentioned here belong to their respective owners. Available features can differ between Cross DJ Pro releases and editions.
 
 <!-- m:7231f7d5f2 -->
+
